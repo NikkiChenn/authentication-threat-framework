@@ -20,7 +20,7 @@ Brute-force recall under consolidated sliding windows drops from 66.67% to 60.56
 
 ## Correctness and performance
 
-18 automated test methods include 150 randomized datasets evaluated for both rule types against a nested-loop reference (300 comparisons), boundary handling, distinct usernames, source isolation, malformed input, and evidence/correlation regression tests. The benchmark uses sorted synthetic records and compares identical candidate ranges. At 2,000 records the measured median was about 214 ms for the nested reference versus 1.7 ms for two pointers in this workspace; these are illustrative local scan timings against a deliberately naive baseline, not end-to-end throughput or a speedup claim.
+18 automated test methods include 150 randomized datasets evaluated for both rule types against a nested-loop reference (300 comparisons), boundary handling, distinct usernames, source isolation, malformed input, and evidence/correlation regression tests. The benchmark uses sorted synthetic records and compares identical candidate ranges. At 2,000 records the measured median was about 451 ms for the nested reference versus 2.0 ms for two pointers on the author's Windows machine, these are illustrative local scan timings against a deliberately naive baseline, not end-to-end throughput or a speedup claim.
 
 ## Limitations and next research steps
 

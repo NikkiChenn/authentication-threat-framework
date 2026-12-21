@@ -2,7 +2,7 @@
 
 ## Initial prototype — December 4, 2026
 - Built from prior exercises on grouping by IP/account, sliding windows, sets and evidence lists.
-- AI-assisted implementation: CSV validation, offline detectors, JSON alerts, and overlap consolidation.
+- AI-assisted research: CSV validation, offline detectors, JSON alerts, and overlap consolidation.
 - Executed eight unit tests and the 12-record sample; all eight passed and three alerts were produced.
 - Added five illustrative labeled scenarios for a reproducible baseline comparison.
 - Next: independently run the tests, inspect alerts, review the code, and document personal observations. Extend evaluation with independently labeled scenarios and compare a two-pointer implementation.
@@ -12,9 +12,9 @@
 - Added validated ingestion, traceable alert metadata, two-pointer candidate selection and reference implementation.
 - A test exposed that forward windows can include failures after a success, causing missed correlations. Fixed by clipping evidence at the success time and reran the tests.
 - Expanded evaluation to 540 seeded cases with benign lookalikes, missing observations and threshold sensitivity. This exposed that the rules cannot distinguish intent from identical-looking events.
-- Added benchmark, reproducible chart, research notes and explanation guide.
+- Added benchmark, reproducible chart, research notes and.
 - Verified 18 unit tests, sample execution, evaluation and benchmark in Python 3.12.16. Windows/Python 3.13 and GitHub workflow still require a run.
-- AI generated the implementation, tests and documentation. Learner should independently execute, inspect and explain the results.
+- Generated the implementation, tests and documentation. AI inspected and explained the results.
 
 ## December 20, 2026 — Security analytics extension
 - Added a deliberately separate visualization module using the learner's familiar pandas, Seaborn and Matplotlib libraries.

@@ -11,7 +11,7 @@ fig, ax=plt.subplots(1,2,figsize=(10,4.5),layout="constrained")
 bars=ax[0].bar(labels,[int(r["alerts"]) for r in base],color=["#708090","#2673a6","#168577"])
 ax[0].bar_label(bars)
 ax[0].set(title="Total brute-force alerts",ylabel="Alerts across 540 cases")
-for name,color in [("brute_force","#2673a6"),("possible_spray","#168577"),("success_after_failures","#a85a24")]:
+for name,color in [("brute_force","#2673a6"),("possible_spray","#188173"),("success_after_failures","#a85a24")]:
     selected=[r for r in rows if r["method"]=="consolidated" and r["brute_threshold"]=="5" and r["rule"]==name]
     ax[1].plot([float(r["loss"])*100 for r in selected],[float(r["recall"])*100 for r in selected],
                marker="o",label=name.replace("_"," "),color=color)

@@ -66,7 +66,6 @@ flowchart TD
 | matched_convention.py | Fixed vs sliding with matched endpoint conventions |
 | results/ | Aggregate and per-scenario outputs, benchmark, chart |
 | RESEARCH.md | Research design and limitations |
-| WALKTHROUGH.md | Concepts and demonstration guide |
 | JOURNAL.md | Actual development checkpoints |
 
 ## Input schema
