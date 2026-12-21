@@ -1,0 +1,9 @@
+events,method,median_ms,candidate_windows
+250,reference,6.573,248
+250,sliding,0.245,248
+500,reference,23.234,498
+500,sliding,0.492,498
+1000,reference,88.179,998
+1000,sliding,1.018,998
+2000,reference,451.5,1998
+2000,sliding,2.011,1998

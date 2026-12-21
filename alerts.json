@@ -1,0 +1,191 @@
+[
+  {
+    "alert_id": "51a36931c287e433ed80",
+    "rule": "brute_force",
+    "source_ip": "203.0.113.50",
+    "users": [
+      "admin"
+    ],
+    "first_seen": "2026-11-24T09:02:00+00:00",
+    "last_seen": "2026-11-24T09:02:40+00:00",
+    "failed_attempts": 5,
+    "reason": "Repeated failed logins from one source against one account.",
+    "assessment": "requires investigation; not confirmed compromise",
+    "configuration": {
+      "window_seconds": 60,
+      "brute_threshold": 5,
+      "spray_threshold": 3,
+      "mode": "sliding",
+      "consolidate": true,
+      "exclusive_end": false
+    },
+    "event_ids": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "evidence": [
+      {
+        "event_id": "3",
+        "timestamp": "2026-11-24T09:02:00",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "4",
+        "timestamp": "2026-11-24T09:02:10",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "5",
+        "timestamp": "2026-11-24T09:02:20",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "6",
+        "timestamp": "2026-11-24T09:02:30",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "7",
+        "timestamp": "2026-11-24T09:02:40",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "FAILURE"
+      }
+    ]
+  },
+  {
+    "alert_id": "5ab3a433b8d4a8a0a0cc",
+    "rule": "success_after_failures",
+    "source_ip": "203.0.113.50",
+    "users": [
+      "admin"
+    ],
+    "first_seen": "2026-11-24T09:02:00+00:00",
+    "last_seen": "2026-11-24T09:02:50+00:00",
+    "failed_attempts": 5,
+    "reason": "A successful login followed a qualifying failure window for the same source and account.",
+    "assessment": "requires investigation; not confirmed compromise",
+    "configuration": {
+      "window_seconds": 60,
+      "brute_threshold": 5,
+      "spray_threshold": 3,
+      "mode": "sliding",
+      "consolidate": true,
+      "exclusive_end": false
+    },
+    "event_ids": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "evidence": [
+      {
+        "event_id": "3",
+        "timestamp": "2026-11-24T09:02:00",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "4",
+        "timestamp": "2026-11-24T09:02:10",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "5",
+        "timestamp": "2026-11-24T09:02:20",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "6",
+        "timestamp": "2026-11-24T09:02:30",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "7",
+        "timestamp": "2026-11-24T09:02:40",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "8",
+        "timestamp": "2026-11-24T09:02:50",
+        "username": "admin",
+        "source_ip": "203.0.113.50",
+        "status": "SUCCESS"
+      }
+    ]
+  },
+  {
+    "alert_id": "4dfc61d3ff7be08ec180",
+    "rule": "possible_spray",
+    "source_ip": "198.51.100.25",
+    "users": [
+      "alice",
+      "bob",
+      "charlie"
+    ],
+    "first_seen": "2026-11-24T09:05:00+00:00",
+    "last_seen": "2026-11-24T09:05:20+00:00",
+    "failed_attempts": 3,
+    "reason": "One source failed authentication against multiple accounts; shared password use is not observed.",
+    "assessment": "requires investigation; not confirmed compromise",
+    "configuration": {
+      "window_seconds": 60,
+      "brute_threshold": 5,
+      "spray_threshold": 3,
+      "mode": "sliding",
+      "consolidate": true,
+      "exclusive_end": false
+    },
+    "event_ids": [
+      "9",
+      "10",
+      "11"
+    ],
+    "evidence": [
+      {
+        "event_id": "9",
+        "timestamp": "2026-11-24T09:05:00",
+        "username": "alice",
+        "source_ip": "198.51.100.25",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "10",
+        "timestamp": "2026-11-24T09:05:10",
+        "username": "bob",
+        "source_ip": "198.51.100.25",
+        "status": "FAILURE"
+      },
+      {
+        "event_id": "11",
+        "timestamp": "2026-11-24T09:05:20",
+        "username": "charlie",
+        "source_ip": "198.51.100.25",
+        "status": "FAILURE"
+      }
+    ]
+  }
+]

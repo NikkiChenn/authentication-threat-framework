@@ -1,0 +1,4 @@
+method,tp,fp,fn,tn,alerts,precision,recall
+fixed (exclusive end),102,101,78,259,212,0.5025,0.5667
+"sliding (inclusive end, original)",120,120,60,240,240,0.5,0.6667
+"sliding (exclusive end, matched)",120,120,60,240,240,0.5,0.6667

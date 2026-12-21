@@ -1,0 +1,10 @@
+kind,truth,scenarios,flagged,flagged_percent,expected
+rapid_guessing,1,60,60,100.0,Positive for this rule
+success_after_guessing,1,60,60,100.0,Positive for this rule
+slow_guessing,1,60,0,0.0,Positive for this rule
+legitimate_retries,0,60,60,100.0,Negative for this rule
+legitimate_retry_success,0,60,60,100.0,Negative for this rule
+isolated_failures,0,60,0,0.0,Negative for this rule
+multi_account_attack,0,60,0,0.0,Negative for this rule
+normal_success,0,60,0,0.0,Negative for this rule
+shared_source_retries,0,60,0,0.0,Negative for this rule

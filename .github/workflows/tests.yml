@@ -1,0 +1,20 @@
+name: Detection tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m unittest discover -s tests -v
+      - run: python analyzer.py auth_logs.csv
+      - run: python evaluate.py
+      - run: python matched_convention.py
+      - run: python benchmark.py
+      - run: python -m pip install -r requirements-plot.txt
+      - run: python visualize_security.py
